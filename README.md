@@ -1,13 +1,6 @@
 # base64.zig
 
-A simple and efficient Base64 encoder and decoder for Zig.
-
-## Features
-
-- Pure Zig implementation
-- Zero dependencies
-- Encode and decode Base64 strings
-- Full test coverage
+A simple Base64 encoder and decoder in zig
 
 ## Requirements
 
@@ -17,7 +10,7 @@ A simple and efficient Base64 encoder and decoder for Zig.
 
 Add this package to your `build.zig.zon` dependencies:
 ```bash
-zig fetch --save git+https://github.com/YOUR_USERNAME/base64.zig.git
+zig fetch --save git+https://github.com/lorenzossi/base64.zig.git
 ```
 
 Then in your `build.zig`, add:
@@ -40,7 +33,7 @@ pub fn main() !void {
     const allocator = gpa.allocator();
 
     // Encode
-    const encoded = try Base64.encode(allocator, "Hello, Zig!");
+    const encoded = try Base64.encode(allocator, "Hello world!");
     defer allocator.free(encoded);
     std.debug.print("Encoded: {s}\n", .{encoded});
 
@@ -49,13 +42,6 @@ pub fn main() !void {
     defer allocator.free(decoded);
     std.debug.print("Decoded: {s}\n", .{decoded});
 }
-```
-
-## Testing
-
-Run the test suite:
-```bash
-zig build test
 ```
 
 ## License
