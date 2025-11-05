@@ -1,0 +1,16 @@
+.{
+    .name = .base64,
+    .version = "0.1.0",
+    .fingerprint = 0xcf9232764a9f8fcc, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+    
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
