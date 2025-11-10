@@ -10,7 +10,7 @@ A simple Base64 encoder and decoder in zig
 
 Add this package to your `build.zig.zon` dependencies:
 ```bash
-zig fetch --save git+https://github.com/lorenzossi/base64.zig.git
+zig fetch --save git+https://github.com/lorenzossi/base64.git
 ```
 
 Then in your `build.zig`, add:
